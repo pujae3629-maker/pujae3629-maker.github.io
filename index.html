@@ -6,125 +6,144 @@
 <title>OB Studio | 엘리먼츠 택틱스 Coming Soon</title>
 <meta name="description" content="OB Studio가 준비 중인 정통 RPG 엘리먼츠 택틱스(Elements Tactics). 솔로 플레이 위주로 일곱 땅을 여행하고, 가까운 친구와 근거리 협업 플레이도 즐길 수 있습니다.">
 <link rel="canonical" href="https://pujae3629-maker.github.io/">
+<link rel="alternate" hreflang="ko" href="https://pujae3629-maker.github.io/">
+<link rel="alternate" hreflang="en" href="https://pujae3629-maker.github.io/en/">
+<link rel="alternate" hreflang="ja" href="https://pujae3629-maker.github.io/ja/">
+<link rel="alternate" hreflang="zh-TW" href="https://pujae3629-maker.github.io/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://pujae3629-maker.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OB Studio">
-<meta property="og:title" content="엘리먼츠 택틱스 Coming Soon | OB Studio">
-<meta property="og:description" content="일곱 빛이 깨운 일곱 땅을 여행하는 정통 RPG. OB Studio가 준비하고 있습니다.">
+<meta property="og:title" content="OB Studio | 엘리먼츠 택틱스 Coming Soon">
+<meta property="og:description" content="OB Studio가 준비 중인 정통 RPG 엘리먼츠 택틱스(Elements Tactics). 솔로 플레이 위주로 일곱 땅을 여행하고, 가까운 친구와 근거리 협업 플레이도 즐길 수 있습니다.">
 <meta property="og:url" content="https://pujae3629-maker.github.io/">
 <meta property="og:image" content="https://pujae3629-maker.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#12325f">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/png" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@600;800&family=IBM+Plex+Sans+KR:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
-<header class="bar">
-  <a class="brand" href="#top">OB Studio</a>
-  <nav aria-label="주요 메뉴">
+<header class="side">
+  <a class="logo" href="#top">OB <br>Studio</a>
+  <nav class="menu" aria-label="주요 메뉴">
     <a href="#game">게임</a>
     <a href="#story">이야기</a>
     <a href="#screens">플레이 화면</a>
     <a href="#download">다운로드</a>
   </nav>
+  <nav class="langs" aria-label="언어 선택">
+    <a href="./" lang="ko" hreflang="ko" aria-current="page"><b>한국어</b><i>KO</i></a>
+    <a href="en/" lang="en" hreflang="en"><b>English</b><i>EN</i></a>
+    <a href="ja/" lang="ja" hreflang="ja"><b>日本語</b><i>日</i></a>
+    <a href="zh-tw/" lang="zh-Hant-TW" hreflang="zh-TW"><b>繁體中文</b><i>繁</i></a>
+  </nav>
 </header>
 
 <main id="main">
-<section class="hero" id="top">
-  <img src="assets/hero-2000.jpg" srcset="assets/hero-1000.jpg 1000w, assets/hero-2000.jpg 2000w" sizes="100vw" width="2000" height="1125" fetchpriority="high" alt="엘리먼츠 택틱스 대표 그림. 푸른 하늘 아래 언덕에 모인 기사와 마법사, 그리고 동료들">
-  <div class="intro band">
-    <div>
-      <h1>엘리먼츠 택틱스</h1>
-      <p>일곱 빛이 깨운 일곱 땅을 여행하는 정통 RPG. OB Studio가 준비하고 있습니다.</p>
+<section class="hero" id="top" aria-label="주요 소식">
+  <div class="track" id="track" tabindex="0">
+    <div class="slide" id="s1">
+      <img src="assets/hero-2000.jpg" srcset="assets/hero-1000.jpg 1000w, assets/hero-2000.jpg 2000w" sizes="(min-width:1100px) 85vw, 100vw" fetchpriority="high" alt="엘리먼츠 택틱스 대표 그림. 푸른 하늘 아래 언덕에 모인 기사와 마법사, 그리고 동료들">
+      <div class="copy"><span class="pill">Coming Soon</span><h1>일곱 빛이 깨운 일곱 땅으로</h1><p>정통 RPG 엘리먼츠 택틱스를 준비하고 있습니다.</p></div>
     </div>
-    <p class="soon">Coming Soon</p>
+    <div class="slide" id="s2">
+      <img src="assets/land-dark.jpg" alt="초승달이 뜬 보랏빛 밤의 마을">
+      <div class="copy"><h2>장막을 찢은 자는 누구인가</h2><p>물들어 가는 수호자들을 따라 일곱 땅을 지나갑니다.</p><a class="go" href="#story">이야기 보기</a></div>
+    </div>
+    <div class="slide" id="s3">
+      <img src="assets/shot-coop.jpg" alt="협동 던전에서 시계 모양 마법을 펼치는 마법사">
+      <div class="copy"><h2>가까이 있으면 함께</h2><p>같은 와이파이의 친구와 협동 던전에 들어갑니다.</p><a class="go" href="#screens">플레이 화면 보기</a></div>
+    </div>
+  </div>
+  <div class="tabs" id="tabs">
+    <button type="button" id="t1" aria-controls="s1" aria-current="true">엘리먼츠 택틱스</button>
+    <button type="button" id="t2" aria-controls="s2">일곱 땅의 이야기</button>
+    <button type="button" id="t3" aria-controls="s3">협동 던전</button>
   </div>
 </section>
 
-<section class="band game" id="game">
-  <h2>혼자서 깊게, 가까이 있으면 함께</h2>
-  <dl>
-    <div><dt>정통 RPG</dt><dd>레벨을 올리고, 장비를 갖추고, 땅마다 기다리는 보스에게 도전합니다. 속성의 상성을 읽어 무기를 바꿔 드는 것이 승부를 가릅니다.</dd></div>
-    <div><dt>솔로 플레이 위주</dt><dd>이야기와 모험은 처음부터 끝까지 혼자 즐길 수 있습니다. 용병과 펫이 곁을 지켜 줍니다.</dd></div>
-    <div><dt>롤플레잉</dt><dd>각성자가 되어 마을 사람들의 부탁을 듣고, 직업을 골라 키우고, 나만의 집과 농장을 가꿉니다.</dd></div>
-    <div><dt>근거리 협업 플레이</dt><dd>같은 와이파이에 있는 친구와 두 명에서 네 명까지 협동 던전에 들어갑니다. 쓰러진 친구는 곁에서 일으켜 줄 수 있습니다.</dd></div>
-  </dl>
+<section class="band" id="game">
+  <div class="app">
+    <img src="assets/icon.png" width="88" height="88" alt="">
+    <div><h2>엘리먼츠 택틱스</h2><p>정통 RPG, Windows와 Android로 준비 중</p></div>
+  </div>
+  <div class="bento">
+    <article class="vio"><div><h3>정통 RPG</h3><p>레벨을 올리고, 장비를 갖추고, 땅마다 기다리는 보스에게 도전합니다. 속성의 상성을 읽어 무기를 바꿔 드는 것이 승부를 가릅니다.</p></div><img src="assets/cut-arcanist.png" loading="lazy" alt=""></article>
+    <article class="lil"><h3>솔로 플레이 위주</h3><p>이야기와 모험은 처음부터 끝까지 혼자 즐길 수 있습니다. 용병과 펫이 곁을 지켜 줍니다.</p></article>
+    <article class="lil"><h3>롤플레잉</h3><p>각성자가 되어 마을의 부탁을 듣고, 직업을 골라 키우고, 나만의 집과 농장을 가꿉니다.</p></article>
+    <article class="pic"><img src="assets/shot-coop-boss.jpg" loading="lazy" alt="협동 던전 마지막 방에서 보스와 싸우는 세 사람"><div><h3>근거리 협업 플레이</h3><p>같은 와이파이에 있는 두 명에서 네 명이 함께 던전을 돌파합니다. 쓰러진 친구는 곁에서 일으켜 줄 수 있습니다.</p></div></article>
+  </div>
 </section>
 
-<section class="night" id="story">
-  <div class="band tale">
-    <h2>장막에 금이 간 밤</h2>
-    <blockquote>
-      <p>장막에 금이 간 밤, 하늘에서 일곱 줄기 빛이 떨어졌다.</p>
-      <p>빛의 왕국과 그림자의 왕국 사이, 갈라진 틈에서 새 대지가 솟아올랐고, 일곱 빛은 저마다 땅 하나씩을 깨웠다.</p>
-      <p>사람들은 그 일곱 땅을 ‘엘리멘탈 월드’라 불렀다.</p>
-    </blockquote>
-    <div class="prose">
-      <p>그날 밤, 또 하나의 작은 빛이 새벽샘 마을의 분수 앞에 내려앉습니다. 눈을 뜬 당신의 손등에는 각성자의 표식이 빛나고 있습니다.</p>
-      <p>땅을 지켜 온 수호자들이 하나둘 검은 힘에 물들어 갑니다. 숲의 여왕도, 바다의 왕도, 협곡의 불도 더는 예전의 모습이 아닙니다. 누가 장막을 찢었을까요. 당신은 일곱 땅을 차례로 지나며 그 답에 다가갑니다.</p>
-    </div>
+<section class="band story" id="story">
+  <h2>장막에 금이 간 밤</h2>
+  <div class="tale">
+    <blockquote><p>장막에 금이 간 밤, 하늘에서 일곱 줄기 빛이 떨어졌다.</p><p>빛의 왕국과 그림자의 왕국 사이, 갈라진 틈에서 새 대지가 솟아올랐고, 일곱 빛은 저마다 땅 하나씩을 깨웠다.</p><p>사람들은 그 일곱 땅을 ‘엘리멘탈 월드’라 불렀다.</p></blockquote>
+    <div><p>그날 밤, 또 하나의 작은 빛이 새벽샘 마을의 분수 앞에 내려앉습니다. 눈을 뜬 당신의 손등에는 각성자의 표식이 빛나고 있습니다.</p><p>땅을 지켜 온 수호자들이 하나둘 검은 힘에 물들어 갑니다. 숲의 여왕도, 바다의 왕도 더는 예전의 모습이 아닙니다. 당신은 일곱 땅을 차례로 지나며 그 답에 다가갑니다.</p></div>
   </div>
-  <div class="band lands">
+  <div class="rowhead">
     <h2>일곱 땅의 여정</h2>
-    <ol>
-      <li><img src="assets/land-grass.jpg" width="1200" height="675" loading="lazy" alt="거대한 나무 위에 집을 지은 숲 마을"><h3>풀의 땅, 새벽샘 마을</h3><p>각성자가 처음 눈을 뜬 곳. 북쪽 숲에서 뿌리가 썩어 들어가고, 숲의 여왕 드리아델이 균열의 힘에 물듭니다.</p></li>
-      <li><img src="assets/land-water.jpg" width="1200" height="675" loading="lazy" alt="나무 부두와 배가 있는 푸른 항구 마을"><h3>물의 군도, 물결 포구 세라운</h3><p>등불이 꺼진 바다로 집게 병사들이 줄지어 몰려옵니다. 투구 안쪽에는 삼지창 문양이 새겨져 있습니다.</p></li>
-      <li><img src="assets/land-fire.jpg" width="1200" height="675" loading="lazy" alt="용암이 흐르는 협곡의 요새"><h3>불의 협곡, 잿불 요새 카르덴</h3><p>요새의 봉화가 한꺼번에 꺼집니다. 도마뱀의 비늘에서는 누군가 퍼뜨린 검은 불씨가 나옵니다.</p></li>
-      <li><img src="assets/land-earth.jpg" width="1200" height="675" loading="lazy" alt="수정이 빛나는 지하 광산 마을"><h3>땅의 고원, 바위뿌리 광산촌 도르멘</h3><p>땅이 자꾸 흔들립니다. 울리는 광석과 쓰러진 표지석이 모두 옛 거신이 잠든 북쪽을 가리킵니다.</p></li>
-      <li><img src="assets/land-wind.jpg" width="1200" height="675" loading="lazy" alt="구름 위 절벽을 잇는 다리와 풍차"><h3>바람의 하늘, 구름다리 마을 에일라</h3><p>거칠어진 바람이 폭풍의 눈으로 빨려 들어갑니다. 매들은 북쪽 하늘을 피해 날아다닙니다.</p></li>
-      <li><img src="assets/land-dark.jpg" width="1200" height="675" loading="lazy" alt="초승달이 뜬 보랏빛 밤의 마을"><h3>어둠의 장막, 그늘달 마을 녹투르</h3><p>묘지의 등불이 하나씩 꺼져 갑니다. 검은 기사들이 맹세한 이름을 따라가면 장막 너머에 닿습니다.</p></li>
-      <li><img src="assets/land-light.jpg" width="1200" height="675" loading="lazy" alt="황금빛 하늘 아래 흰 대리석 성도"><h3>빛의 성역, 여명 성도 솔라시아</h3><p>마지막 땅은 눈부시게 밝습니다. 그런데 성역의 수호병들이 순례자에게 창을 겨누고 있습니다.</p></li>
-    </ol>
+    <div class="arrows"><button type="button" id="prev" aria-label="이전 땅">←</button><button type="button" id="next" aria-label="다음 땅">→</button></div>
   </div>
+  <ol class="lands" id="lands" tabindex="0" aria-label="일곱 땅의 여정">
+    <li><div><img src="assets/land-grass.jpg" style="object-position:41% 50%" loading="lazy" alt=""><h3>풀의 땅</h3></div><b>새벽샘 마을</b><p>각성자가 처음 눈을 뜬 곳. 북쪽 숲의 뿌리가 썩어 들어가고, 여왕 드리아델이 균열의 힘에 물듭니다.</p></li>
+    <li><div><img src="assets/land-water.jpg" style="object-position:27% 50%" loading="lazy" alt=""><h3>물의 군도</h3></div><b>물결 포구 세라운</b><p>등불이 꺼진 바다로 집게 병사들이 몰려옵니다. 투구 안쪽에는 삼지창 문양이 새겨져 있습니다.</p></li>
+    <li><div><img src="assets/land-fire.jpg" style="object-position:22% 50%" loading="lazy" alt=""><h3>불의 협곡</h3></div><b>잿불 요새 카르덴</b><p>요새의 봉화가 한꺼번에 꺼집니다. 도마뱀의 비늘에서는 누군가 퍼뜨린 검은 불씨가 나옵니다.</p></li>
+    <li><div><img src="assets/land-earth.jpg" style="object-position:78% 50%" loading="lazy" alt=""><h3>땅의 고원</h3></div><b>바위뿌리 광산촌 도르멘</b><p>땅이 자꾸 흔들립니다. 울리는 광석이 모두 옛 거신이 잠든 북쪽을 가리킵니다.</p></li>
+    <li><div><img src="assets/land-wind.jpg" style="object-position:22% 50%" loading="lazy" alt=""><h3>바람의 하늘</h3></div><b>구름다리 마을 에일라</b><p>거칠어진 바람이 폭풍의 눈으로 빨려 들어갑니다. 매들은 북쪽 하늘을 피해 날아다닙니다.</p></li>
+    <li><div><img src="assets/land-dark.jpg" style="object-position:30% 50%" loading="lazy" alt=""><h3>어둠의 장막</h3></div><b>그늘달 마을 녹투르</b><p>묘지의 등불이 하나씩 꺼져 갑니다. 검은 기사들이 맹세한 이름을 따라가면 장막 너머에 닿습니다.</p></li>
+    <li><div><img src="assets/land-light.jpg" style="object-position:24% 50%" loading="lazy" alt=""><h3>빛의 성역</h3></div><b>여명 성도 솔라시아</b><p>마지막 땅은 눈부시게 밝습니다. 그런데 성역의 수호병들이 순례자에게 창을 겨누고 있습니다.</p></li>
+  </ol>
 </section>
 
-<section class="band heroes">
-  <h2>다섯 직업에서 시작하는 각성자</h2>
-  <ul>
-    <li><img src="assets/hero-guardian_f.jpg" width="560" height="560" loading="lazy" alt=""><h3>가디언</h3><p>창과 방패로 앞을 지키는 수호자</p></li>
-    <li><img src="assets/hero-blader_m.jpg" width="560" height="560" loading="lazy" alt=""><h3>블레이더</h3><p>쌍검으로 파고드는 근접 딜러</p></li>
-    <li><img src="assets/hero-ranger_f.jpg" width="560" height="560" loading="lazy" alt=""><h3>레인저</h3><p>활로 거리를 다스리는 사수</p></li>
-    <li><img src="assets/hero-arcanist_f.jpg" width="560" height="560" loading="lazy" alt=""><h3>아르카니스트</h3><p>오브와 지팡이를 쓰는 마법사</p></li>
-    <li><img src="assets/hero-harmonist_m.jpg" width="560" height="560" loading="lazy" alt=""><h3>하모니스트</h3><p>공명종으로 치유하고 북돋는 조력자</p></li>
+<section class="band">
+  <h2>다섯 직업, 나만의 각성자</h2>
+  <ul class="jobs">
+    <li><img src="assets/cut-guardian.png" loading="lazy" alt=""><h3>가디언</h3><p>창과 방패로 앞을 지키는 수호자</p></li>
+    <li><img src="assets/cut-blader.png" loading="lazy" alt=""><h3>블레이더</h3><p>쌍검으로 파고드는 근접 딜러</p></li>
+    <li><img src="assets/cut-ranger.png" loading="lazy" alt=""><h3>레인저</h3><p>활로 거리를 다스리는 사수</p></li>
+    <li><img src="assets/cut-arcanist.png" loading="lazy" alt=""><h3>아르카니스트</h3><p>오브와 지팡이를 쓰는 마법사</p></li>
+    <li><img src="assets/cut-harmonist.png" loading="lazy" alt=""><h3>하모니스트</h3><p>공명종으로 치유하고 북돋는 조력자</p></li>
   </ul>
 </section>
 
-<section class="screens" id="screens">
-  <div class="band">
-    <h2>실제 플레이 화면</h2>
-    <p>개발 중인 버전에서 찍은 화면입니다. 출시할 때는 달라질 수 있습니다. 누르면 크게 볼 수 있습니다.</p>
-    <div class="shots">
-      <a href="assets/shot-water.jpg"><figure><img src="assets/shot-water.jpg" loading="lazy" alt="물의 군도 사냥터에서 여러 몬스터에게 둘러싸인 가디언"><figcaption>물의 군도에서 벌어진 전투</figcaption></figure></a>
-      <a href="assets/shot-coop.jpg"><figure><img src="assets/shot-coop.jpg" loading="lazy" alt="협동 던전에서 시계 모양 마법을 펼치는 마법사와 동료들"><figcaption>친구와 함께하는 협동 던전</figcaption></figure></a>
-      <a href="assets/shot-village.jpg"><figure><img src="assets/shot-village.jpg" loading="lazy" alt="새벽샘 마을 광장에 선 아르카니스트와 여우 펫"><figcaption>모험이 시작되는 새벽샘 마을</figcaption></figure></a>
-      <a href="assets/shot-fire.jpg"><figure><img src="assets/shot-fire.jpg" loading="lazy" alt="용암이 흐르는 불의 협곡 사냥터"><figcaption>불의 협곡, 용암 강가</figcaption></figure></a>
-      <a href="assets/shot-coop-boss.jpg"><figure><img src="assets/shot-coop-boss.jpg" loading="lazy" alt="세 명이 보스의 공격 범위를 피하며 싸우는 협동 던전 마지막 방"><figcaption>협동 던전의 마지막 방</figcaption></figure></a>
-      <a href="assets/shot-class.jpg"><figure><img src="assets/shot-class.jpg" loading="lazy" alt="다섯 직업 가운데 하나를 고르는 캐릭터 만들기 화면"><figcaption>캐릭터 만들기</figcaption></figure></a>
-      <a href="assets/shot-map.jpg"><figure><img src="assets/shot-map.jpg" loading="lazy" alt="일곱 땅이 그려진 월드맵"><figcaption>일곱 땅이 담긴 월드맵</figcaption></figure></a>
-      <a href="assets/shot-house.jpg"><figure><img src="assets/shot-house.jpg" loading="lazy" alt="가구를 놓아 꾸민 집 안"><figcaption>마을에 짓고 꾸미는 내 집</figcaption></figure></a>
-    </div>
+<section class="band" id="screens">
+  <h2>실제 플레이 화면</h2>
+  <p class="note">개발 중인 버전에서 찍은 화면입니다. 출시할 때는 달라질 수 있습니다.</p>
+  <div class="shots" id="shots">
+    <a href="assets/shot-water.jpg"><img src="assets/shot-water.jpg" loading="lazy" alt="물의 군도에서 벌어진 전투"><span>물의 군도에서 벌어진 전투</span></a>
+    <a href="assets/shot-coop.jpg"><img src="assets/shot-coop.jpg" loading="lazy" alt="친구와 함께하는 협동 던전"><span>친구와 함께하는 협동 던전</span></a>
+    <a href="assets/shot-village.jpg"><img src="assets/shot-village.jpg" loading="lazy" alt="모험이 시작되는 새벽샘 마을"><span>모험이 시작되는 새벽샘 마을</span></a>
+    <a href="assets/shot-fire.jpg"><img src="assets/shot-fire.jpg" loading="lazy" alt="불의 협곡, 용암 강가"><span>불의 협곡, 용암 강가</span></a>
+    <a href="assets/shot-class.jpg"><img src="assets/shot-class.jpg" loading="lazy" alt="캐릭터 만들기"><span>캐릭터 만들기</span></a>
+    <a href="assets/shot-map.jpg"><img src="assets/shot-map.jpg" loading="lazy" alt="일곱 땅이 담긴 월드맵"><span>일곱 땅이 담긴 월드맵</span></a>
+    <a href="assets/shot-house.jpg"><img src="assets/shot-house.jpg" loading="lazy" alt="마을에 짓고 꾸미는 내 집"><span>마을에 짓고 꾸미는 내 집</span></a>
   </div>
 </section>
 
-<section class="band download" id="download">
-  <h2>다운로드</h2>
+<section class="get" id="download">
+  <h2>곧 만나요</h2>
   <div>
     <article><h3>Windows</h3><p>PC 버전을 준비하고 있습니다. 준비가 끝나면 이곳에서 내려받을 수 있습니다.</p><button type="button" disabled>다운로드 준비중</button></article>
     <article><h3>Android</h3><p>휴대폰과 태블릿에서 즐기는 버전입니다. 출시 소식을 이곳에서 알려 드리겠습니다.</p><button type="button" disabled>Coming Soon</button></article>
   </div>
 </section>
+
+<footer class="band">
+  <p class="ai">해당 게임은 AI 툴을 활용하여 제작하였습니다.</p>
+  <p>엘리먼츠 택틱스를 만드는 게임 스튜디오, OB Studio입니다.</p>
+  <p>© 2026 OB Studio</p>
+</footer>
 </main>
 
-<footer>
-  <div class="band">
-    <p class="brand">OB Studio</p>
-    <p>엘리먼츠 택틱스를 만드는 게임 스튜디오입니다.</p>
-    <p>© 2026 OB Studio</p>
-  </div>
-</footer>
+<dialog id="view"><form method="dialog"><button aria-label="닫기">×</button></form><img id="big" alt=""></dialog>
+<script src="site.js"></script>
 </body>
 </html>
