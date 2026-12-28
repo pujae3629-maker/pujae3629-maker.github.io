@@ -121,6 +121,17 @@ dialog button{position:absolute;right:12px;top:12px;width:48px;height:48px;borde
 footer{display:grid;gap:6px;padding-top:48px!important;padding-bottom:56px!important;color:var(--soft);font-size:16px}
 .ai{max-width:none;margin-bottom:14px;padding:18px 22px;border-radius:18px;background:var(--lil);color:var(--ink);font-weight:600}
 
+.plain,.policy p a{color:var(--vio);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+
+/* privacy policy */
+.policy{max-width:860px;padding:clamp(32px,5vw,72px) clamp(20px,4vw,56px)}
+.policy h1{font-size:clamp(30px,3.6vw,46px)}
+.policy h2{margin-top:52px;font-size:26px}
+.policy h3{margin-top:28px;font-size:19px;color:var(--vio)}
+.policy p{max-width:none;margin-top:12px}
+.policy .ai{margin:28px 0 20px;font-size:19px}
+.policy>p:last-child{margin-top:56px;color:var(--soft)}
+
 @media(max-width:1099px){
   body{display:block}
   html{scroll-padding-top:84px}

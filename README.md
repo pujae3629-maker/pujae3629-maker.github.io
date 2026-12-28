@@ -4,3 +4,4 @@ OB Studio 소개 사이트입니다. 준비 중인 게임 **엘리먼츠 택틱�
 
 - 주소: https://pujae3629-maker.github.io/
 - 언어: 한국어 `/`, English `/en/`, 日本語 `/ja/`, 繁體中文 `/zh-tw/`
+- 개인정보처리방침: https://pujae3629-maker.github.io/privacy/
