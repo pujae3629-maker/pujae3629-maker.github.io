@@ -24,6 +24,7 @@ body{display:grid;grid-template-columns:232px minmax(0,1fr)}
 .logo{font:800 27px/1.05 Unbounded,var(--sans);letter-spacing:-.04em;color:var(--vio);padding:0 12px}
 .menu{display:grid;gap:4px;margin-top:48px}
 .menu a{padding:11px 14px;border-radius:14px;font-weight:600}
+.menu .sub{padding:7px 14px 7px 28px;font-size:15px;font-weight:500;color:var(--soft)}
 .menu a:hover{background:var(--lil);color:var(--vio)}
 .langs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:auto;padding-top:28px}
 .langs a{display:grid;place-items:center;min-height:44px;border-radius:12px;font-size:15px;background:var(--lil);white-space:nowrap}
@@ -104,6 +105,11 @@ blockquote{display:grid;gap:14px;font-size:clamp(20px,1.9vw,26px);font-weight:60
 .shots a:nth-child(-n+4){grid-column:span 3}
 .shots img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:24px;background:var(--lil)}
 .shots span{display:block;margin:12px 4px 0;font-weight:600}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.phones{grid-template-columns:repeat(4,minmax(0,1fr))}
+.phones a,.phones a:nth-child(-n+4){grid-column:auto}
+.phones img{aspect-ratio:9/16}
+.phones+.note{margin-top:20px}
 .shots a:hover span{color:var(--vio)}
 dialog{width:min(1600px,96vw);max-width:none;max-height:96vh;padding:0;border:0;border-radius:20px;overflow:hidden;background:var(--ink)}
 dialog::backdrop{background:rgb(23 8 66/.8)}
@@ -137,19 +143,21 @@ footer{display:grid;gap:6px;padding-top:48px!important;padding-bottom:56px!impor
   html{scroll-padding-top:84px}
   .side{z-index:5;height:auto;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;overflow:visible}
   .logo{padding:0;font-size:19px}.logo br{display:none}
-  .menu{display:flex;margin:0 auto 0 12px}.menu a{padding:10px 12px}
+  .menu{display:flex;margin:0 auto 0 12px}.menu a{padding:10px;font-size:15px;white-space:nowrap}
+  .menu .sub{display:none}
   .langs{display:flex;margin:0;padding:0;gap:4px}
   .langs a{width:44px;border-radius:50%}
   .langs b{display:none}.langs i{display:block}
   main{padding:0 12px}
   .slide{height:min(calc(100vh - 150px),64vw)}
   .bento article{grid-column:span 2}.bento .vio,.bento .pic{grid-column:1/-1}
+  .three article{grid-column:auto}
   .jobs{grid-template-columns:repeat(6,minmax(0,1fr))}
   .jobs li{grid-column:span 2}.jobs li:nth-child(n+4){grid-column:span 3}
   .jobs li:nth-child(n+4) img{aspect-ratio:4/3;object-fit:contain;object-position:bottom}
 }
+@media(max-width:999px){.menu{display:none}}
 @media(max-width:760px){
-  .menu{display:none}
   .slide{height:auto;min-height:0;background:var(--ink)}
   .slide::after{display:none}
   .slide>img{height:auto;aspect-ratio:16/10}
@@ -169,6 +177,9 @@ footer{display:grid;gap:6px;padding-top:48px!important;padding-bottom:56px!impor
   .jobs li:nth-child(n+4) img{aspect-ratio:1}
   .shots a,.shots a:nth-child(-n+4){grid-column:1/-1}
   .shots img{border-radius:20px}
+  .three{grid-template-columns:minmax(0,1fr)}
+  .phones{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+  .phones a,.phones a:nth-child(-n+4){grid-column:auto}
 }
 @media(max-width:360px){.logo{font-size:16px}.langs a{width:40px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

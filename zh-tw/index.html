@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OB Studio | Elements Tactics 即將推出</title>
-<meta name="description" content="《Elements Tactics》是 OB Studio 正在開發的正統 RPG。以單人遊玩為主，踏遍七片大地，也能與身邊的朋友一起享受近距離合作。">
+<title>OB Studio | Elements Tactics 與更多開發中的遊戲</title>
+<meta name="description" content="介紹 OB Studio 正在開發的遊戲：正統 RPG《Elements Tactics》、培育韓國足球的《打造足球強國》，以及找不同遊戲《I’m the Sight King》。">
 <link rel="canonical" href="https://pujae3629-maker.github.io/zh-tw/">
 <link rel="alternate" hreflang="ko" href="https://pujae3629-maker.github.io/">
 <link rel="alternate" hreflang="en" href="https://pujae3629-maker.github.io/en/">
@@ -13,8 +13,8 @@
 <link rel="alternate" hreflang="x-default" href="https://pujae3629-maker.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OB Studio">
-<meta property="og:title" content="OB Studio | Elements Tactics 即將推出">
-<meta property="og:description" content="《Elements Tactics》是 OB Studio 正在開發的正統 RPG。以單人遊玩為主，踏遍七片大地，也能與身邊的朋友一起享受近距離合作。">
+<meta property="og:title" content="OB Studio | Elements Tactics 與更多開發中的遊戲">
+<meta property="og:description" content="介紹 OB Studio 正在開發的遊戲：正統 RPG《Elements Tactics》、培育韓國足球的《打造足球強國》，以及找不同遊戲《I’m the Sight King》。">
 <meta property="og:url" content="https://pujae3629-maker.github.io/zh-tw/">
 <meta property="og:image" content="https://pujae3629-maker.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -33,9 +33,11 @@
 <header class="side">
   <a class="logo" href="#top">OB <br>Studio</a>
   <nav class="menu" aria-label="主選單">
-    <a href="#game">遊戲</a>
-    <a href="#story">故事</a>
-    <a href="#screens">遊戲畫面</a>
+    <a href="#game">Elements Tactics</a>
+    <a class="sub" href="#story">故事</a>
+    <a class="sub" href="#screens">遊戲畫面</a>
+    <a href="#football">打造足球強國</a>
+    <a href="#sight">找不同</a>
     <a href="#download">下載</a>
   </nav>
   <nav class="langs" aria-label="選擇語言">
@@ -54,18 +56,18 @@
       <div class="copy"><span class="pill">Coming Soon</span><h1>前往七道光喚醒的七片大地</h1><p>正統 RPG《Elements Tactics》正在開發中。</p></div>
     </div>
     <div class="slide" id="s2">
-      <img src="../assets/land-dark.jpg" alt="弦月高掛的紫色夜晚村莊">
-      <div class="copy"><h2>是誰撕裂了帷幕？</h2><p>追尋逐漸被侵蝕的守護者，走過七片大地。</p><a class="go" href="#story">閱讀故事</a></div>
+      <img src="../assets/hero-football.jpg" alt="《打造足球強國》比賽畫面，兩隊球員在坐滿觀眾的球場上爭搶足球">
+      <div class="copy"><h2>從社區球場踢向世界之巔</h2><p>在《打造足球強國》中，讓球隊與韓國足球一起成長。</p><a class="go" href="#football">查看遊戲</a></div>
     </div>
     <div class="slide" id="s3">
-      <img src="../assets/shot-coop.jpg" alt="魔法師在合作地城施展時鐘形狀的魔法">
-      <div class="copy"><h2>近在身邊，就一起玩</h2><p>與同一個 Wi-Fi 的朋友挑戰合作地城。</p><a class="go" href="#screens">觀看遊戲畫面</a></div>
+      <img src="../assets/hero-sight.jpg" alt="並排的兩張海底照片，海星與珊瑚的顏色不同">
+      <div class="copy"><h2>60 秒內找出 5 個不同</h2><p>來挑戰找不同遊戲《I’m the Sight King》。</p><a class="go" href="#sight">查看遊戲</a></div>
     </div>
   </div>
   <div class="tabs" id="tabs">
     <button type="button" id="t1" aria-controls="s1" aria-current="true">Elements Tactics</button>
-    <button type="button" id="t2" aria-controls="s2">七片大地的故事</button>
-    <button type="button" id="t3" aria-controls="s3">合作地城</button>
+    <button type="button" id="t2" aria-controls="s2">打造足球強國</button>
+    <button type="button" id="t3" aria-controls="s3">找不同</button>
   </div>
 </section>
 
@@ -117,7 +119,7 @@
 <section class="band" id="screens">
   <h2>實際遊戲畫面</h2>
   <p class="note">畫面擷取自開發中的韓文版，正式推出時可能有所不同。</p>
-  <div class="shots" id="shots">
+  <div class="shots">
     <a href="../assets/shot-water.jpg"><img src="../assets/shot-water.jpg" loading="lazy" alt="水之群島的戰鬥"><span>水之群島的戰鬥</span></a>
     <a href="../assets/shot-coop.jpg"><img src="../assets/shot-coop.jpg" loading="lazy" alt="與朋友一起挑戰合作地城"><span>與朋友一起挑戰合作地城</span></a>
     <a href="../assets/shot-village.jpg"><img src="../assets/shot-village.jpg" loading="lazy" alt="冒險啟程的曉泉村"><span>冒險啟程的曉泉村</span></a>
@@ -128,18 +130,56 @@
   </div>
 </section>
 
+<section class="band" id="football">
+  <div class="app">
+    <img src="../assets/icon-football.png" width="88" height="88" loading="lazy" alt="">
+    <div><h2>打造足球強國</h2><p>足球經營養成遊戲，Android 版開發中</p></div>
+  </div>
+  <div class="bento three">
+    <article class="lil"><h3>從第四級到第一級</h3><p>從 14 支球隊中選擇一支，自韓國第四級聯賽出發。簽下球員、擴建球場與俱樂部會館，挑戰升級。</p></article>
+    <article class="lil"><h3>從地方開始培育足球</h3><p>你也是韓國足球的本部長。在全國地圖上興建球場、支援足球隊，地方的足球基礎越穩固，有天分的訓練生就越多。</p></article>
+    <article class="lil"><h3>戰術由你決定</h3><p>安排陣型與先發，親自觀看比賽。通過足球測驗取得教練資格後，比賽中可用的指示卡也會增加。</p></article>
+  </div>
+  <div class="shots phones">
+    <a href="../assets/football-map.jpg"><img src="../assets/football-map.jpg" width="720" height="1280" loading="lazy" alt="全國地圖與各地足球基礎"><span>全國地圖與各地足球基礎</span></a>
+    <a href="../assets/football-tactics.jpg"><img src="../assets/football-tactics.jpg" width="720" height="1280" loading="lazy" alt="安排陣型與先發"><span>安排陣型與先發</span></a>
+    <a href="../assets/football-match.jpg"><img src="../assets/football-match.jpg" width="720" height="1280" loading="lazy" alt="邊下指示邊觀看比賽"><span>邊下指示邊觀看比賽</span></a>
+    <a href="../assets/football-region.jpg"><img src="../assets/football-region.jpg" width="720" height="1280" loading="lazy" alt="投資地方足球"><span>投資地方足球</span></a>
+  </div>
+  <p class="note">畫面擷取自開發中的韓文版，正式推出時可能有所不同。</p>
+</section>
+
+<section class="band" id="sight">
+  <div class="app">
+    <img src="../assets/icon-sight.png" width="88" height="88" loading="lazy" alt="">
+    <div><h2>I’m the Sight King</h2><p>找不同遊戲，Android 版開發中</p></div>
+  </div>
+  <div class="bento three">
+    <article class="lil"><h3>60 秒，5 個不同</h3><p>比較兩張圖片，在時間內找出所有不同之處。連續找到可獲得連擊分數，卡住時還能使用提示。</p></article>
+    <article class="lil"><h3>10 種主題，70 個關卡</h3><p>旅遊景點、美食、動物、動畫，每一關都會更換主題，途中也穿插了較簡單的關卡。</p></article>
+    <article class="lil"><h3>走在地圖上的專屬角色</h3><p>挑選帽子、髮型、眼鏡與衣服來打扮角色。每通過一關，角色就會在地圖上前進一步。</p></article>
+  </div>
+  <div class="shots phones">
+    <a href="../assets/sight-start.jpg"><img src="../assets/sight-start.jpg" width="720" height="1280" loading="lazy" alt="開始畫面"><span>開始畫面</span></a>
+    <a href="../assets/sight-play.jpg"><img src="../assets/sight-play.jpg" width="720" height="1280" loading="lazy" alt="找出兩張圖的不同"><span>找出兩張圖的不同</span></a>
+    <a href="../assets/sight-map.jpg"><img src="../assets/sight-map.jpg" width="720" height="1280" loading="lazy" alt="關卡地圖"><span>關卡地圖</span></a>
+    <a href="../assets/sight-clear.jpg"><img src="../assets/sight-clear.jpg" width="720" height="1280" loading="lazy" alt="全部找到即可獲得星星"><span>全部找到即可獲得星星</span></a>
+  </div>
+  <p class="note">畫面擷取自開發中的韓文版，正式推出時可能有所不同。</p>
+</section>
+
 <section class="get" id="download">
   <h2>很快就能見面</h2>
   <div>
-    <article><h3>Windows</h3><p>PC 版正在準備中，完成後即可在此下載。</p><button type="button" disabled>下載準備中</button></article>
-    <article><h3>Android</h3><p>可在手機與平板上遊玩的版本。推出消息將在此公布。</p><button type="button" disabled>Coming Soon</button></article>
+    <article><h3>Windows</h3><p>《Elements Tactics》PC 版正在準備中，完成後即可在此下載。</p><button type="button" disabled>下載準備中</button></article>
+    <article><h3>Android</h3><p>三款遊戲都正在準備手機與平板版本。推出消息將在此公布。</p><button type="button" disabled>Coming Soon</button></article>
   </div>
 </section>
 
 <footer class="band">
-  <p class="ai">本遊戲運用 AI 工具製作。</p>
-  <p>OB Studio 是製作《Elements Tactics》的遊戲工作室。</p>
-  <p><a class="plain" href="privacy/">隱私權政策</a></p>
+  <p class="ai">本站遊戲運用 AI 工具製作。</p>
+  <p>OB Studio 是製作《Elements Tactics》、《打造足球強國》與《I’m the Sight King》的遊戲工作室。</p>
+  <p><a class="plain" href="privacy/">Elements Tactics 隱私權政策</a></p>
   <p>© 2026 OB Studio</p>
 </footer>
 </main>

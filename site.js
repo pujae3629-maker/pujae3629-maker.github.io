@@ -24,7 +24,7 @@
 
   // Screenshots open large; without script the link opens the image
   const view = $('view');
-  $('shots').addEventListener('click', e => {
+  for (const box of document.querySelectorAll('.shots')) box.addEventListener('click', e => {
     const a = e.target.closest('a');
     if (!a || !view.showModal || e.ctrlKey || e.metaKey) return;
     e.preventDefault();
